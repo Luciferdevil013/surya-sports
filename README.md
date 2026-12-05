@@ -22,4 +22,4 @@ Open http://localhost:4173. Run `npm run build` after editing, then refresh the 
 - `src/site.js` handles the navigation menu and downloadable project brief.
 - `src/assets/` contains the logo and campaign image.
 
-Use `npm run build` to produce the deployable files. The existing hosted checkout remains under `surya-sports-media/`.
+Netlify builds from the repository root and publishes `dist/` using `netlify.toml`. The optional local hosting checkout under `surya-sports-media/` is ignored by this repository.
