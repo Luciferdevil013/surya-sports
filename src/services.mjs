@@ -1,0 +1,98 @@
+export const services = [
+  {
+    slug: 'cricket-tipster', name: 'Cricket Tipster Content', channel: 'Match previews & analysis', symbol: '◉',
+    title: 'Give cricket fans more to follow.',
+    intro: 'Build a regular matchday content series with cricket previews, form analysis, and predictions for fan communities.',
+    items: [
+      ['Match previews', 'Cover recent form, pitch conditions, and player matchups ahead of key fixtures.'],
+      ['Matchday social content', 'Turn analysis into short videos, graphics, and posts for your audience.'],
+      ['Tournament content planning', 'Map previews, live discussion prompts, and post-match recaps around your fixture calendar.'],
+    ],
+    fit: 'For cricket creators, sports publishers, and fan communities covering a series or a full season.',
+    faq: ['Can we book content for a single series?', 'Yes. Share the fixture list, channels, and publishing schedule in your project brief.'],
+  },
+  {
+    slug: 'gaming-platform-promotion', name: 'Gaming Platform Promotion', channel: 'Game & app launches', symbol: '✦',
+    title: 'Bring players to your platform.',
+    intro: 'Plan launches and player acquisition campaigns for gaming apps, multiplayer platforms, and online communities.',
+    items: [
+      ['Launch strategy', 'Plan campaign messaging, channel selection, and launch timing around the audience you want to reach.'],
+      ['Gameplay creative', 'Create briefs for gameplay clips, tutorials, and creator content that show players what to expect.'],
+      ['Player acquisition reporting', 'Measure installs, sign-ups, and first sessions where tracking supports them.'],
+    ],
+    fit: 'For game studios and platform teams launching a title, releasing an update, or growing an existing player community.',
+    faq: ['Can you promote an existing platform?', 'Yes. Share your platform link, target audience, and the action you want new players to take.'],
+  },
+  {
+    slug: 'esports-campaigns', name: 'Esports Campaigns', channel: 'Tournaments & creators', symbol: '✳',
+    title: 'Build an audience for match day.',
+    intro: 'Promote esports tournaments, livestreams, and team announcements with event creative and creator partnerships.',
+    items: [
+      ['Event promotion', 'Plan registration announcements, schedule reveals, and reminders before the event.'],
+      ['Creator partnerships', 'Prepare briefs for streamers and creators whose audiences follow the game or competition.'],
+      ['Matchday coverage', 'Plan social posts for results, highlights, and sponsor placements.'],
+    ],
+    fit: 'For tournament organisers, esports teams, and brands sponsoring competitive gaming events.',
+    faq: ['Can you help with both sign-ups and stream promotion?', 'Yes. We can plan separate calls to action for competitors and viewers across the event schedule.'],
+  },
+  {
+    slug: 'telegram-channel-promotion', name: 'Telegram Channel Promotion', channel: 'Channel growth & content', symbol: '✦',
+    title: 'Give people a reason to join.',
+    intro: 'Grow your Telegram channel with clear join campaigns, creator partnerships, and a posting plan that keeps subscribers engaged.',
+    items: [
+      ['Channel setup and onboarding', 'Refine your channel description and pinned welcome post so new subscribers know what they will get.'],
+      ['Cross-promotion campaigns', 'Plan social posts and creator shout-outs that give interested audiences a clear way to join.'],
+      ['Content planning and reporting', 'Build a posting schedule and review subscriber growth, post views, and reactions.'],
+    ],
+    fit: 'For sports publishers, gaming communities, and creators who want to grow a Telegram audience around regular updates.',
+    faq: ['Can you promote an existing Telegram channel?', 'Yes. Include your channel link, current audience, and subscriber goals in your project brief.'],
+  },
+  {
+    slug: 'meta-ads', name: 'Meta Ads', channel: 'Facebook & Instagram', symbol: '◎',
+    title: 'Turn attention into action.',
+    intro: 'Reach new audiences, test your strongest creative, and give interested customers a reason to come back.',
+    items: [
+      ['Campaign strategy', 'Build campaigns around the action you need, from event registrations to purchases or qualified leads.'],
+      ['Audience and creative testing', 'Compare offers, hooks, formats, and audiences with a test plan that gives each idea room to prove itself.'],
+      ['Optimisation and retargeting', 'Use conversion data to refine spend and bring relevant offers back to people who have already shown interest.'],
+    ],
+    fit: 'For launches, online stores, gyms, and events that need to find new audiences and convert existing demand.',
+    faq: ['What do I need before launching?', 'We start with your offer, landing page, available ad assets, and access to your Meta ad account.'],
+  },
+  {
+    slug: 'paid-search', name: 'Paid Search', channel: 'Google Ads', symbol: '◉',
+    title: 'Show up when it matters.',
+    intro: 'Put your offer in front of people searching for what you sell, from local memberships to online products.',
+    items: [
+      ['Keyword and intent research', 'Group searches around what people are looking to do and prioritise the terms that fit your offer.'],
+      ['Campaign and landing page alignment', 'Write relevant ads and send visitors to pages that answer the promise made in the search result.'],
+      ['Search term and bid management', 'Review which searches trigger ads, exclude irrelevant traffic, and adjust budgets around conversion data.'],
+    ],
+    fit: 'For businesses with an offer people already search for and a clear next step on their website.',
+    faq: ['Can we target a specific location?', 'Yes. We can build campaigns around the cities or service areas you actually cover.'],
+  },
+  {
+    slug: 'social-creative', name: 'Social Creative', channel: 'Content & campaign assets', symbol: '✳',
+    title: 'Make the scroll stop.',
+    intro: 'Get campaign ideas and platform-ready creative shaped around how your audience watches, reads, and shares.',
+    items: [
+      ['Campaign concepts', 'Develop distinct creative angles for your audience, offer, and moment in the season.'],
+      ['Short-form scripts and briefs', 'Turn concepts into hooks, shot lists, and scripts your team or creators can produce.'],
+      ['Creative variations', 'Adapt the strongest ideas across formats and build variations for testing in paid and organic placements.'],
+    ],
+    fit: 'For brands that need fresh campaign ideas, a clearer brief for creators, or more variety in their paid social ads.',
+    faq: ['Can you work with our existing footage?', 'Yes. Share what you have and we can plan edits, new hooks, and variations around usable material.'],
+  },
+  {
+    slug: 'performance-reporting', name: 'Performance Reporting', channel: 'Tracking & measurement', symbol: '◒',
+    title: 'Know what moves the needle.',
+    intro: 'See what your spend is doing, where customers drop off, and what to test next.',
+    items: [
+      ['Measurement plan', 'Agree on the conversions and metrics that reflect your goals, then review how those events are tracked.'],
+      ['Channel and creative reporting', 'Compare campaigns using consistent metrics and highlight what changed since the previous period.'],
+      ['Prioritised next steps', 'Turn findings into a short list of actions, with an owner or decision for each when agreed.'],
+    ],
+    fit: 'For teams running campaigns across multiple platforms that want a clearer view of results and spending decisions.',
+    faq: ['Which numbers will you report?', 'We agree on them up front. They can include cost per lead, sales, conversion rate, and revenue where tracking supports it.'],
+  },
+];
