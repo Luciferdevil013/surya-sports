@@ -5,11 +5,27 @@ export const services = [
     intro: 'Build a regular matchday content series with cricket previews, form analysis, and predictions for fan communities.',
     items: [
       ['Match previews', 'Cover recent form, pitch conditions, and player matchups ahead of key fixtures.'],
-      ['Matchday social content', 'Turn analysis into short videos, graphics, and posts for your audience.'],
-      ['Tournament content planning', 'Map previews, live discussion prompts, and post-match recaps around your fixture calendar.'],
+      ['Matchday social content', 'Turn team news and pitch analysis into match preview reels and shareable graphics. Use Stories for toss and lineup updates.'],
+      ['Tournament content planning', 'Build a fixture calendar for Instagram previews, Telegram match updates, and post-match recaps.'],
     ],
     fit: 'For cricket creators, sports publishers, and fan communities covering a series or a full season.',
+    example: ['Cover a three-match series', 'Plan a preview reel and match card for each fixture, followed by a lineup update and a short recap.'],
+    briefInputs: 'Share your fixture list, publishing channels, and preferred turnaround.',
     faq: ['Can we book content for a single series?', 'Yes. Share the fixture list, channels, and publishing schedule in your project brief.'],
+  },
+  {
+    slug: 'cricket-betting-ads', name: 'Cricket Betting Ads', channel: 'Eligible markets only', symbol: '◉',
+    title: 'Plan ads around the cricket calendar.',
+    intro: 'Enquire about cricket betting ad campaigns for licensed operators in markets where betting advertising is permitted.',
+    items: [
+      ['Market and channel review', 'Start with the target market, operator licence, and platform requirements. Campaigns targeting India are excluded.'],
+      ['Matchday creative', 'Plan fixture-led ads for eligible adult audiences with the required responsible gambling messaging.'],
+      ['Campaign reporting', 'Define metrics for approved placements and review results across fixtures and creative formats.'],
+    ],
+    fit: 'For licensed sportsbooks with authorisation to advertise in their target market and on their chosen channels.',
+    example: ['Scope a campaign for an eligible market', 'Review the operator licence, audience restrictions, and platform approvals before briefing any creative.'],
+    briefInputs: 'Share the licensed operator, target jurisdiction, proposed placements, and fixture dates.',
+    faq: ['What should we include in the brief?', 'Share your target market, licence details, proposed channels, and fixture dates.'],
   },
   {
     slug: 'gaming-platform-promotion', name: 'Gaming Platform Promotion', channel: 'Game & app launches', symbol: '✦',
@@ -21,6 +37,8 @@ export const services = [
       ['Player acquisition reporting', 'Measure installs, sign-ups, and first sessions where tracking supports them.'],
     ],
     fit: 'For game studios and platform teams launching a title, releasing an update, or growing an existing player community.',
+    example: ['Launch a multiplayer app', 'Test a gameplay demo against a short tutorial, then compare installs and first sessions by creative.'],
+    briefInputs: 'Share your store links, launch date, gameplay footage, and priority markets.',
     faq: ['Can you promote an existing platform?', 'Yes. Share your platform link, target audience, and the action you want new players to take.'],
   },
   {
@@ -33,6 +51,8 @@ export const services = [
       ['Matchday coverage', 'Plan social posts for results, highlights, and sponsor placements.'],
     ],
     fit: 'For tournament organisers, esports teams, and brands sponsoring competitive gaming events.',
+    example: ['Fill a tournament bracket', 'Announce registrations with creator clips, remind teams before the cutoff, and promote the finals stream separately.'],
+    briefInputs: 'Share the tournament rules, schedule, registration link, and stream details.',
     faq: ['Can you help with both sign-ups and stream promotion?', 'Yes. We can plan separate calls to action for competitors and viewers across the event schedule.'],
   },
   {
@@ -45,6 +65,8 @@ export const services = [
       ['Content planning and reporting', 'Build a posting schedule and review subscriber growth, post views, and reactions.'],
     ],
     fit: 'For sports publishers, gaming communities, and creators who want to grow a Telegram audience around regular updates.',
+    example: ['Build a matchday update channel', 'Prepare a pinned welcome post and test creator referrals around a fixture, then review joins and post views.'],
+    briefInputs: 'Share your channel link, current posting cadence, and the audience you want to reach.',
     faq: ['Can you promote an existing Telegram channel?', 'Yes. Include your channel link, current audience, and subscriber goals in your project brief.'],
   },
   {
@@ -57,6 +79,8 @@ export const services = [
       ['Optimisation and retargeting', 'Use conversion data to refine spend and bring relevant offers back to people who have already shown interest.'],
     ],
     fit: 'For launches, online stores, gyms, and events that need to find new audiences and convert existing demand.',
+    example: ['Drive registrations for a sports event', 'Test a fixture announcement against a venue or player-led creative, then compare registration costs.'],
+    briefInputs: 'Share your event page, registration goal, budget range, and available creative.',
     faq: ['What do I need before launching?', 'We start with your offer, landing page, available ad assets, and access to your Meta ad account.'],
   },
   {
@@ -69,6 +93,8 @@ export const services = [
       ['Search term and bid management', 'Review which searches trigger ads, exclude irrelevant traffic, and adjust budgets around conversion data.'],
     ],
     fit: 'For businesses with an offer people already search for and a clear next step on their website.',
+    example: ['Reach people searching for tickets', 'Group searches by fixture or venue and send each group to the most relevant ticket page.'],
+    briefInputs: 'Share your landing pages, target locations, and the action visitors should take.',
     faq: ['Can we target a specific location?', 'Yes. We can build campaigns around the cities or service areas you actually cover.'],
   },
   {
@@ -81,6 +107,8 @@ export const services = [
       ['Creative variations', 'Adapt the strongest ideas across formats and build variations for testing in paid and organic placements.'],
     ],
     fit: 'For brands that need fresh campaign ideas, a clearer brief for creators, or more variety in their paid social ads.',
+    example: ['Turn one shoot into a week of posts', 'Use the same footage to brief a player interview reel, a fixture teaser, and short clips for matchday Stories.'],
+    briefInputs: 'Share your footage, brand guidelines, priority formats, and publishing dates.',
     faq: ['Can you work with our existing footage?', 'Yes. Share what you have and we can plan edits, new hooks, and variations around usable material.'],
   },
   {
@@ -93,6 +121,8 @@ export const services = [
       ['Prioritised next steps', 'Turn findings into a short list of actions, with an owner or decision for each when agreed.'],
     ],
     fit: 'For teams running campaigns across multiple platforms that want a clearer view of results and spending decisions.',
+    example: ['Review how a tournament campaign performed', 'Compare registrations, acquisition cost, and audience response across channels. Use the review to pick the next test.'],
+    briefInputs: 'Share the reporting period, available campaign data, and the decisions the report needs to inform.',
     faq: ['Which numbers will you report?', 'We agree on them up front. They can include cost per lead, sales, conversion rate, and revenue where tracking supports it.'],
   },
 ];

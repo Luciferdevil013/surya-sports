@@ -1,6 +1,6 @@
 # Surya Sports Media
 
-The editable website source is in `src/`. The build generates a static site in `dist/` with the homepage and a dedicated page for each service.
+The editable website source is in `src/`. The build generates a static site in `dist/` with the homepage, five main section pages, and a dedicated page for each service.
 
 ## Run locally
 
@@ -14,7 +14,8 @@ Open http://localhost:4173. Run `npm run build` after editing, then refresh the 
 
 ## Edit the website
 
-- `src/pages/home.mjs` contains the homepage and project brief form.
+- `src/pages/home.mjs` contains the homepage.
+- `src/pages/sections.mjs` contains the Services, Approach, About, Clients, and Contact pages, including the project brief form.
 - `src/pages/service.mjs` contains the shared service page template.
 - `src/services.mjs` contains service names, URLs, deliverables, and FAQs.
 - `src/layout.mjs` contains shared navigation, footer, and metadata.
