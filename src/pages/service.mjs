@@ -1,36 +1,67 @@
-import { services } from '../services.mjs';
-import { page, serviceUrl } from '../layout.mjs';
+import { page, chars, words, arrow, sun, marquee } from '../layout.mjs';
+import { services, serviceUrl, pad } from '../content/services.mjs';
+import { stack } from './shared.mjs';
 
 export function renderService(service) {
+  const index = services.indexOf(service);
+  const next = services[(index + 1) % services.length];
   const briefUrl = '/contact/?service=' + service.slug + '#brief';
+
   const content = `
-<section class="service-hero" data-service="${service.slug}"><div class="shell">
-  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">${service.name}</span></nav>
-  <div class="service-banner">
-    <div><p class="label">${service.channel}</p><h1>${service.name}<span aria-hidden="true">.</span></h1><p class="service-tagline">${service.title}</p><p class="lede">${service.intro}</p><a class="button solid service-cta" href="${briefUrl}">Start a ${service.name} brief</a></div>
-    <div class="service-art" aria-hidden="true"><i></i><i></i><i></i><span>${service.symbol}</span></div>
+<section class="svc-hero" aria-labelledby="svc-title">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <nav class="breadcrumb label" aria-label="Breadcrumb" data-anim><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">${pad(index + 1)}</span></nav>
+  <div class="svc-hero-grid">
+    <div>
+      <p class="label" data-anim><span class="dot"></span>${service.channel}</p>
+      <h1 id="svc-title" class="svc-title" data-anim>${chars(service.name)}<span class="sun-dot" aria-hidden="true">.</span></h1>
+      <p class="svc-tagline serif" data-anim>${words(service.title)}</p>
+    </div>
+    <div class="orbit" aria-hidden="true" data-tilt>
+      <i></i><i></i><i></i>
+      <span class="orbit-sym">${service.symbol}</span>
+      <span class="orbit-ball"></span>
+    </div>
   </div>
-</div></section>
-<section class="shell section deliverables">
-  <div class="section-head" data-reveal><h2>What’s included</h2></div>
-  <div class="deliverable-grid">${service.items.map(([heading, text]) => `<article data-reveal><h3>${heading}</h3><p>${text}</p></article>`).join('')}</div>
+  <div class="page-hero-foot">
+    <p class="hero-lede" data-anim>${words(service.intro)}</p>
+    <a class="btn btn-sun" href="${briefUrl}" data-magnetic="0.3" data-anim><span>Start a brief</span>${arrow}</a>
+  </div>
 </section>
-<section class="tinted"><div class="shell section approach">
-  <div data-reveal><h2>Who it’s for</h2><p>${service.fit}</p></div>
-  <details class="faq" data-reveal><summary>${service.faq[0]}</summary><p>${service.faq[1]}</p></details>
-</div></section>
-<section class="shell section approach planning-section" aria-labelledby="service-example">
-  <article>
-    <p class="label">Example project</p>
-    <h2 id="service-example">${service.example[0]}</h2>
-    <p>${service.example[1]}</p>
-  </article>
-  <article>
-    <h3>What to bring to the brief</h3>
-    <p>${service.briefInputs}</p>
-    <a class="button solid" href="${briefUrl}">Start your brief <span aria-hidden="true">↗</span></a>
-  </article>
+${marquee([service.short, service.channel, service.short, 'Surya Sports Media'], { outline: true })}
+<section class="stack-section" aria-labelledby="included-title">
+  <div class="section-head"><p class="label">Deliverables</p><h2 id="included-title" class="display" data-anim>${words('What’s included')}</h2></div>
+  ${stack(service.items)}
 </section>
-<section class="shell section related" data-reveal><h2>Explore other services</h2><nav aria-label="Other services">${services.filter(item => item !== service).map(item => `<a class="button outline" href="${serviceUrl(item)}">${item.name}</a>`).join('')}</nav></section>`;
-  return page(service.name, service.intro, content, service);
+<section class="light fit" aria-labelledby="fit-title">
+  <div class="fit-grid">
+    <div>
+      <p class="label">Who it’s for</p>
+      <h2 id="fit-title" class="display-sm" data-anim>${words(service.fit)}</h2>
+    </div>
+    <div class="fit-side">
+      <details class="faq" data-reveal><summary><span>${service.faq[0]}</span><i aria-hidden="true"></i></summary><div class="faq-body"><p>${service.faq[1]}</p></div></details>
+      <div class="example" data-reveal>
+        <p class="label">Example project</p>
+        <h3>${service.example[0]}</h3>
+        <p>${service.example[1]}</p>
+      </div>
+      <div class="example" data-reveal>
+        <p class="label">Bring to the brief</p>
+        <p>${service.briefInputs}</p>
+        <a class="btn btn-dark" href="${briefUrl}" data-magnetic="0.3"><span>Start your brief</span>${arrow}</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="next" aria-label="Next service">
+  <a class="next-link" href="${serviceUrl(next)}" data-cursor="Next">
+    <span class="label">Next service / ${pad(services.indexOf(next) + 1)}</span>
+    <span class="next-name">${next.name}</span>
+    <span class="next-fill" aria-hidden="true"></span>
+  </a>
+  <nav class="related" aria-label="Other services">${services.filter(s => s !== service).map(s => `<a href="${serviceUrl(s)}">${s.name}</a>`).join('')}</nav>
+</section>`;
+
+  return page({ title: service.name, description: service.intro, content, active: service, bodyClass: 'is-service' });
 }

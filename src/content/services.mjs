@@ -1,6 +1,6 @@
 export const services = [
   {
-    slug: 'cricket-tipster', name: 'Cricket Tipster Content', channel: 'Match previews & analysis', symbol: '◉',
+    slug: 'cricket-tipster', name: 'Cricket Tipster Content', short: 'Cricket Content', channel: 'Match previews & analysis', symbol: '◉',
     title: 'Give cricket fans more to follow.',
     intro: 'Build a regular matchday content series with cricket previews, form analysis, and predictions for fan communities.',
     items: [
@@ -14,7 +14,7 @@ export const services = [
     faq: ['Can we book content for a single series?', 'Yes. Share the fixture list, channels, and publishing schedule in your project brief.'],
   },
   {
-    slug: 'cricket-betting-ads', name: 'Cricket Betting Ads', channel: 'Eligible markets only', symbol: '◉',
+    slug: 'cricket-betting-ads', name: 'Cricket Betting Ads', short: 'Betting Ads', channel: 'Eligible markets only', symbol: '◉',
     title: 'Plan ads around the cricket calendar.',
     intro: 'Enquire about cricket betting ad campaigns for licensed operators in markets where betting advertising is permitted.',
     items: [
@@ -28,7 +28,7 @@ export const services = [
     faq: ['What should we include in the brief?', 'Share your target market, licence details, proposed channels, and fixture dates.'],
   },
   {
-    slug: 'gaming-platform-promotion', name: 'Gaming Platform Promotion', channel: 'Game & app launches', symbol: '✦',
+    slug: 'gaming-platform-promotion', name: 'Gaming Platform Promotion', short: 'Gaming Platforms', channel: 'Game & app launches', symbol: '✦',
     title: 'Bring players to your platform.',
     intro: 'Plan launches and player acquisition campaigns for gaming apps, multiplayer platforms, and online communities.',
     items: [
@@ -42,7 +42,7 @@ export const services = [
     faq: ['Can you promote an existing platform?', 'Yes. Share your platform link, target audience, and the action you want new players to take.'],
   },
   {
-    slug: 'esports-campaigns', name: 'Esports Campaigns', channel: 'Tournaments & creators', symbol: '✳',
+    slug: 'esports-campaigns', name: 'Esports Campaigns', short: 'Esports', channel: 'Tournaments & creators', symbol: '✳',
     title: 'Build an audience for match day.',
     intro: 'Promote esports tournaments, livestreams, and team announcements with event creative and creator partnerships.',
     items: [
@@ -56,7 +56,7 @@ export const services = [
     faq: ['Can you help with both sign-ups and stream promotion?', 'Yes. We can plan separate calls to action for competitors and viewers across the event schedule.'],
   },
   {
-    slug: 'telegram-channel-promotion', name: 'Telegram Channel Promotion', channel: 'Channel growth & content', symbol: '✦',
+    slug: 'telegram-channel-promotion', name: 'Telegram Channel Promotion', short: 'Telegram Growth', channel: 'Channel growth & content', symbol: '✦',
     title: 'Give people a reason to join.',
     intro: 'Grow your Telegram channel with clear join campaigns, creator partnerships, and a posting plan that keeps subscribers engaged.',
     items: [
@@ -70,7 +70,7 @@ export const services = [
     faq: ['Can you promote an existing Telegram channel?', 'Yes. Include your channel link, current audience, and subscriber goals in your project brief.'],
   },
   {
-    slug: 'meta-ads', name: 'Meta Ads', channel: 'Facebook & Instagram', symbol: '◎',
+    slug: 'meta-ads', name: 'Meta Ads', short: 'Meta Ads', channel: 'Facebook & Instagram', symbol: '◎',
     title: 'Turn attention into action.',
     intro: 'Reach new audiences, test your strongest creative, and give interested customers a reason to come back.',
     items: [
@@ -84,7 +84,7 @@ export const services = [
     faq: ['What do I need before launching?', 'We start with your offer, landing page, available ad assets, and access to your Meta ad account.'],
   },
   {
-    slug: 'paid-search', name: 'Paid Search', channel: 'Google Ads', symbol: '◉',
+    slug: 'paid-search', name: 'Paid Search', short: 'Paid Search', channel: 'Google Ads', symbol: '◉',
     title: 'Show up when it matters.',
     intro: 'Put your offer in front of people searching for what you sell, from local memberships to online products.',
     items: [
@@ -98,7 +98,7 @@ export const services = [
     faq: ['Can we target a specific location?', 'Yes. We can build campaigns around the cities or service areas you actually cover.'],
   },
   {
-    slug: 'social-creative', name: 'Social Creative', channel: 'Content & campaign assets', symbol: '✳',
+    slug: 'social-creative', name: 'Social Creative', short: 'Social Creative', channel: 'Content & campaign assets', symbol: '✳',
     title: 'Make the scroll stop.',
     intro: 'Get campaign ideas and platform-ready creative shaped around how your audience watches, reads, and shares.',
     items: [
@@ -112,7 +112,7 @@ export const services = [
     faq: ['Can you work with our existing footage?', 'Yes. Share what you have and we can plan edits, new hooks, and variations around usable material.'],
   },
   {
-    slug: 'performance-reporting', name: 'Performance Reporting', channel: 'Tracking & measurement', symbol: '◒',
+    slug: 'performance-reporting', name: 'Performance Reporting', short: 'Reporting', channel: 'Tracking & measurement', symbol: '◒',
     title: 'Know what moves the needle.',
     intro: 'See what your spend is doing, where customers drop off, and what to test next.',
     items: [
@@ -126,3 +126,6 @@ export const services = [
     faq: ['Which numbers will you report?', 'We agree on them up front. They can include cost per lead, sales, conversion rate, and revenue where tracking supports it.'],
   },
 ];
+
+export const serviceUrl = (service) => '/services/' + service.slug + '/';
+export const pad = (n) => String(n).padStart(2, '0');
